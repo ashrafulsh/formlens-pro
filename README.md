@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-[![CI](https://github.com/Srabon444/formlens-pro/actions/workflows/ci.yml/badge.svg)](https://github.com/Srabon444/formlens-pro/actions/workflows/ci.yml)
+[![CI](https://github.com/ashrafulsh/formlens-pro/actions/workflows/ci.yml/badge.svg)](https://github.com/ashrafulsh/formlens-pro/actions/workflows/ci.yml)
 
 ## About
 
@@ -13,13 +13,13 @@ FormLens Pro turns scanned **credit card** and **account opening** forms into st
 model reads each page, every field is checked against Bangladesh banking rules, and a second person reviews the
 result before anything reaches core banking. Each step lands in a hash-chained audit log.
 
-[![Walkthrough: upload, extraction, a flagged field fixed, four-eyes approval, the audit chain](site/media/walkthrough.gif)](https://srabon444.github.io/formlens-pro/#walkthrough)
+[![Walkthrough: upload, extraction, a flagged field fixed, four-eyes approval, the audit chain](site/media/walkthrough.gif)](https://ashrafulsh.github.io/formlens-pro/#walkthrough)
 
-<p align="center"><a href="https://srabon444.github.io/formlens-pro/#walkthrough">▶ Watch the walkthrough</a> · <a href="site/media/walkthrough.mp4">MP4 in this repo</a></p>
+<p align="center"><a href="https://ashrafulsh.github.io/formlens-pro/#walkthrough">▶ Watch the walkthrough</a> · <a href="site/media/walkthrough.mp4">MP4 in this repo</a></p>
 
 | | |
 | --- | --- |
-| [**System design**](https://srabon444.github.io/formlens-pro/) | Architecture, status flow, database design, controls and evaluation |
+| [**System design**](https://ashrafulsh.github.io/formlens-pro/) | Architecture, status flow, database design, controls and evaluation |
 | [**Forms and rules**](formlens/forms.py) | The two forms, their fields and the extraction prompt |
 | [**License**](LICENSE) | MIT |
 
